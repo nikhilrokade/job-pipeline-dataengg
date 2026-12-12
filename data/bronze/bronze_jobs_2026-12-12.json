@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_pipeline": "regional_de_ats_ingestion",
+    "ingested_at_utc": "2026-12-12T06:39:15.548584+00:00",
+    "record_count": 4,
+    "companies_scanned": [
+      "PubMatic",
+      "Avalara",
+      "Thoughtworks",
+      "Elastic",
+      "Fractal Analytics",
+      "Databricks",
+      "Canonical",
+      "GitLab",
+      "Atlan",
+      "CleverTap",
+      "BrowserStack",
+      "Razorpay"
+    ]
+  },
+  "records": [
+    {
+      "dedup_fingerprint": "88da7804900e53b3d1e5ee890e7efc9c620ce030553927b028114c33eff1c09c",
+      "company_board": "databricks",
+      "source": "greenhouse",
+      "ingested_at_utc": "2026-12-12T06:39:15.548584+00:00",
+      "raw_payload": {
+        "id": 8407895002,
+        "title": "Senior Manager - Technical Solutions (Big Data / AI)",
+        "company_name": "Databricks",
+        "location": {
+          "name": "Bengaluru, India"
+        },
+        "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407895002",
+        "updated_at": "2026-12-07T00:45:37-05:00",
+        "first_published": "2026-02-18T12:27:40-05:00"
+      }
+    },
+    {
+      "dedup_fingerprint": "1129c9fa047854474288565e1d5257a65c72ac9646bb9d1775e6578135471c35",
+      "company_board": "databricks",
+      "source": "greenhouse",
+      "ingested_at_utc": "2026-12-12T06:39:15.548584+00:00",
+      "raw_payload": {
+        "id": 8926498002,
+        "title": "Staff Software Engineer- Databricks AI",
+        "company_name": "Databricks",
+        "location": {
+          "name": "Bengaluru, India"
+        },
+        "absolute_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
+        "updated_at": "2026-12-11T05:35:33-05:00",
+        "first_published": "2026-11-02T00:02:35-05:00"
+      }
+    },
+    {
+      "dedup_fingerprint": "82b8cbd5340c1a4b3469e3342e6192913fa284ff6ddec5245987f5f04b8f1582",
+      "company_board": "gitlab",
+      "source": "greenhouse",
+      "ingested_at_utc": "2026-12-12T06:39:15.548584+00:00",
+      "raw_payload": {
+        "id": 8883003002,
+        "title": "Director, Analytics Engineering ",
+        "company_name": "GitLab",
+        "location": {
+          "name": "Remote, Canada; Remote, United States"
+        },
+        "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8883003002",
+        "updated_at": "2026-11-06T15:25:07-05:00",
+        "first_published": "2026-10-13T10:52:13-04:00"
+      }
+    },
+    {
+      "dedup_fingerprint": "1755a5b9b2b090b7c5b94ed919e69213764eda248badcdd3401c1e1a1ea0358c",
+      "company_board": "gitlab",
+      "source": "greenhouse",
+      "ingested_at_utc": "2026-12-12T06:39:15.548584+00:00",
+      "raw_payload": {
+        "id": 8773028002,
+        "title": "Intermediate Backend Engineer, Pipeline Authoring",
+        "company_name": "GitLab",
+        "location": {
+          "name": "Remote, Poland"
+        },
+        "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8773028002",
+        "updated_at": "2026-12-04T04:17:03-05:00",
+        "first_published": "2026-09-09T10:16:04-04:00"
+      }
+    }
+  ]
+}
