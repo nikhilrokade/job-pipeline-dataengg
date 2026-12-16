@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_pipeline": "regional_de_ats_ingestion",
-    "ingested_at_utc": "2026-12-16T06:42:21.789287+00:00",
+    "ingested_at_utc": "2026-12-16T21:51:48.550056+00:00",
     "record_count": 3,
     "companies_scanned": [
       "PubMatic",
@@ -23,7 +23,7 @@
       "dedup_fingerprint": "88da7804900e53b3d1e5ee890e7efc9c620ce030553927b028114c33eff1c09c",
       "company_board": "databricks",
       "source": "greenhouse",
-      "ingested_at_utc": "2026-12-16T06:42:21.789287+00:00",
+      "ingested_at_utc": "2026-12-16T21:51:48.550056+00:00",
       "raw_payload": {
         "id": 8407895002,
         "title": "Senior Manager - Technical Solutions (Big Data / AI)",
@@ -40,7 +40,7 @@
       "dedup_fingerprint": "1129c9fa047854474288565e1d5257a65c72ac9646bb9d1775e6578135471c35",
       "company_board": "databricks",
       "source": "greenhouse",
-      "ingested_at_utc": "2026-12-16T06:42:21.789287+00:00",
+      "ingested_at_utc": "2026-12-16T21:51:48.550056+00:00",
       "raw_payload": {
         "id": 8926498002,
         "title": "Staff Software Engineer- Databricks AI",
@@ -57,7 +57,7 @@
       "dedup_fingerprint": "1755a5b9b2b090b7c5b94ed919e69213764eda248badcdd3401c1e1a1ea0358c",
       "company_board": "gitlab",
       "source": "greenhouse",
-      "ingested_at_utc": "2026-12-16T06:42:21.789287+00:00",
+      "ingested_at_utc": "2026-12-16T21:51:48.550056+00:00",
       "raw_payload": {
         "id": 8773028002,
         "title": "Intermediate Backend Engineer, Pipeline Authoring",
